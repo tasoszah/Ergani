@@ -13,9 +13,8 @@ namespace Ergani
         /// <summary>
         /// The name of the parameter
         /// </summary>
-        [JsonConverter(typeof(ParameterNameToStringJsonConverter))]
         [JsonProperty("ParameterName")]
-        public ParameterName? ParameterName { get; set; }
+        public string? ParameterName { get; set; }
 
         /// <summary>
         /// The value of the parameter

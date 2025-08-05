@@ -1,4 +1,5 @@
 ﻿using Atom.Web;
+using Newtonsoft.Json;
 
 namespace Ergani
 {
@@ -12,6 +13,7 @@ namespace Ergani
         /// <summary>
         /// Represents a request model for cards
         /// </summary>
+        [JsonProperty("Cards")]
         public CardRequestModel? Cards { get; set; }
 
         #endregion

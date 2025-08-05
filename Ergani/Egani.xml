@@ -1,0 +1,798 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Ergani</name>
+    </assembly>
+    <members>
+        <member name="T:Ergani.AuthenticationRequestModel">
+            <summary>
+            Represents a request model for creating an authentication
+            </summary>
+        </member>
+        <member name="P:Ergani.AuthenticationRequestModel.Username">
+            <summary>
+            The username
+            </summary>
+        </member>
+        <member name="P:Ergani.AuthenticationRequestModel.Password">
+            <summary>
+            The password
+            </summary>
+        </member>
+        <member name="P:Ergani.AuthenticationRequestModel.UserType">
+            <summary>
+            The user type
+            </summary>
+        </member>
+        <member name="M:Ergani.AuthenticationRequestModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.CancelDocumentRequestModel">
+            <summary>
+            Represents a request model for canceling a document
+            </summary>
+        </member>
+        <member name="P:Ergani.CancelDocumentRequestModel.TypeOfDocument">
+            <summary>
+            The active submission code
+            </summary>
+        </member>
+        <member name="P:Ergani.CancelDocumentRequestModel.ProtocolNumber">
+            <summary>
+            The protocol number
+            </summary>
+        </member>
+        <member name="P:Ergani.CancelDocumentRequestModel.SubmissionDate">
+            <summary>
+            The submission date
+            </summary>
+        </member>
+        <member name="M:Ergani.CancelDocumentRequestModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.CardDetailRequestModel">
+            <summary>
+            Represents the response model a card detail.
+            </summary>
+        </member>
+        <member name="P:Ergani.CardDetailRequestModel.VATNumber">
+            <summary>
+            The VAT number of the employee
+            </summary>
+        </member>
+        <member name="P:Ergani.CardDetailRequestModel.LastName">
+            <summary>
+            The last name of the employee
+            </summary>
+        </member>
+        <member name="P:Ergani.CardDetailRequestModel.FirstName">
+            <summary>
+            The first name of the employee
+            </summary>
+        </member>
+        <member name="P:Ergani.CardDetailRequestModel.Type">
+            <summary>
+            The type
+            </summary>
+        </member>
+        <member name="P:Ergani.CardDetailRequestModel.ReferenceDate">
+            <summary>
+            the reference date for the card detail request
+            </summary>
+        </member>
+        <member name="P:Ergani.CardDetailRequestModel.Date">
+            <summary>
+            The date of the card detail request
+            </summary>
+        </member>
+        <member name="P:Ergani.CardDetailRequestModel.Reason">
+            <summary>
+            The reason for the card detail request
+            </summary>
+        </member>
+        <member name="M:Ergani.CardDetailRequestModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.CardDetailsRequestModel">
+            <summary>
+            Represents a request model for card details
+            </summary>
+        </member>
+        <member name="P:Ergani.CardDetailsRequestModel.CardDetails">
+            <summary>
+            A list of card details
+            </summary>
+        </member>
+        <member name="M:Ergani.CardDetailsRequestModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.CardRequestModel">
+            <summary>
+            Represents a request model for a list of cards
+            </summary>
+        </member>
+        <member name="P:Ergani.CardRequestModel.Card">
+            <summary>
+            Represents a request model for cards
+            </summary>
+        </member>
+        <member name="M:Ergani.CardRequestModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.CardsRequestModel">
+            <summary>
+            Represents a request model for cards
+            </summary>
+        </member>
+        <member name="P:Ergani.CardsRequestModel.Cards">
+            <summary>
+            Represents a request model for cards
+            </summary>
+        </member>
+        <member name="M:Ergani.CardsRequestModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.DetailsRequestModel">
+            <summary>
+            Represents a request model for card details 
+            </summary>
+        </member>
+        <member name="P:Ergani.DetailsRequestModel.Details">
+            <summary>
+            The card details
+            </summary>
+        </member>
+        <member name="M:Ergani.DetailsRequestModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.EmbeddedCardRequestModel">
+            <summary>
+            Represents a request model for a card
+            </summary>
+        </member>
+        <member name="P:Ergani.EmbeddedCardRequestModel.VATNumber">
+            <summary>
+            The VAT number of the employer
+            </summary>
+        </member>
+        <member name="P:Ergani.EmbeddedCardRequestModel.BranchNumber">
+            <summary>
+            The branch number
+            </summary>
+        </member>
+        <member name="P:Ergani.EmbeddedCardRequestModel.Comments">
+            <summary>
+            The comments
+            </summary>
+        </member>
+        <member name="P:Ergani.EmbeddedCardRequestModel.Details">
+            <summary>
+            The details
+            </summary>
+        </member>
+        <member name="M:Ergani.EmbeddedCardRequestModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.ExecuteServiceRequestModel">
+            <summary>
+            Represents a request model for executing a service
+            </summary>
+        </member>
+        <member name="P:Ergani.ExecuteServiceRequestModel.ServiceCode">
+            <summary>
+            The service code
+            </summary>
+        </member>
+        <member name="P:Ergani.ExecuteServiceRequestModel.Parameters">
+            <summary>
+            The parameters 
+            </summary>
+        </member>
+        <member name="M:Ergani.ExecuteServiceRequestModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.ExecuteServicesParametersRequestModel">
+            <summary>
+            Represents a request model for parameters of ExecuteServices endpoint
+            </summary>
+        </member>
+        <member name="P:Ergani.ExecuteServicesParametersRequestModel.ParameterName">
+            <summary>
+            The name of the parameter
+            </summary>
+        </member>
+        <member name="P:Ergani.ExecuteServicesParametersRequestModel.ParameterValue">
+            <summary>
+            The value of the parameter
+            </summary>
+        </member>
+        <member name="M:Ergani.ExecuteServicesParametersRequestModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.ServiceListParametersRequestModel">
+            <summary>
+            Represents a request model for parameters of ServicesList endpoint
+            </summary>
+        </member>
+        <member name="P:Ergani.ServiceListParametersRequestModel.Name">
+            <summary>
+            The name of the parameter
+            </summary>
+        </member>
+        <member name="P:Ergani.ServiceListParametersRequestModel.Description">
+            <summary>
+            The description of the parameter
+            </summary>
+        </member>
+        <member name="P:Ergani.ServiceListParametersRequestModel.IsRequired">
+            <summary>
+            A flag that indicates whether the parameter is required
+            </summary>
+        </member>
+        <member name="P:Ergani.ServiceListParametersRequestModel.Type">
+            <summary>
+            The type of the parameter
+            </summary>
+        </member>
+        <member name="P:Ergani.ServiceListParametersRequestModel.MaxLenght">
+            <summary>
+            The maximum length of the parameter value if it is a string
+            </summary>
+        </member>
+        <member name="M:Ergani.ServiceListParametersRequestModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.ServiceRequestModel">
+            <summary>
+            Represents a request model for a service
+            </summary>
+        </member>
+        <member name="P:Ergani.ServiceRequestModel.Name">
+            <summary>
+            The name of the service
+            </summary>
+        </member>
+        <member name="P:Ergani.ServiceRequestModel.Description">
+            <summary>
+            The description of the service
+            </summary>
+        </member>
+        <member name="P:Ergani.ServiceRequestModel.Parameters">
+            <summary>
+            The parameters of the service
+            </summary>
+        </member>
+        <member name="M:Ergani.ServiceRequestModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.DocumentCardDetailResponseModel">
+            <summary>
+            Represents a card detail
+            </summary>
+        </member>
+        <member name="F:Ergani.DocumentCardDetailResponseModel.mVATNumber">
+            <summary>
+            The member of the <see cref="P:Ergani.DocumentCardDetailResponseModel.VATNumber"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.DocumentCardDetailResponseModel.mLastName">
+            <summary>
+            The member of the <see cref="P:Ergani.DocumentCardDetailResponseModel.LastName"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.DocumentCardDetailResponseModel.mFirstName">
+            <summary>
+            The member of the <see cref="P:Ergani.DocumentCardDetailResponseModel.FirstName"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.DocumentCardDetailResponseModel.mReason">
+            <summary>
+            The member of the <see cref="P:Ergani.DocumentCardDetailResponseModel.Reason"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.DocumentCardDetailResponseModel.VATNumber">
+            <summary>
+            The employee's VAT number
+            </summary>
+        </member>
+        <member name="P:Ergani.DocumentCardDetailResponseModel.LastName">
+            <summary>
+            The employee's last name
+            </summary>
+        </member>
+        <member name="P:Ergani.DocumentCardDetailResponseModel.FirstName">
+            <summary>
+            The employee's first name
+            </summary>
+        </member>
+        <member name="P:Ergani.DocumentCardDetailResponseModel.Action">
+            <summary>
+            The action type 
+            </summary>
+        </member>
+        <member name="P:Ergani.DocumentCardDetailResponseModel.ReferenceDate">
+            <summary>
+            The reference date
+            </summary>
+        </member>
+        <member name="P:Ergani.DocumentCardDetailResponseModel.Date">
+            <summary>
+            The creation date
+            </summary>
+        </member>
+        <member name="P:Ergani.DocumentCardDetailResponseModel.Reason">
+            <summary>
+            Reason code to be filled in case of late submission
+            </summary>
+        </member>
+        <member name="M:Ergani.DocumentCardDetailResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.DocumentCardDetailResponseModel.ToString">
+            <inheritdoc/>
+        </member>
+        <member name="T:Ergani.DocumentCardDetailsResponseModel">
+            <summary>
+            Represents a list of card details
+            </summary>
+        </member>
+        <member name="F:Ergani.DocumentCardDetailsResponseModel.mCardDetails">
+            <summary>
+            The member of the <see cref="P:Ergani.DocumentCardDetailsResponseModel.CardDetails"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.DocumentCardDetailsResponseModel.CardDetails">
+            <summary>
+            The card details
+            </summary>
+        </member>
+        <member name="M:Ergani.DocumentCardDetailsResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.DocumentCardResponseModel">
+            <summary>
+            Represents a list of cards
+            </summary>
+        </member>
+        <member name="F:Ergani.DocumentCardResponseModel.mCard">
+            <summary>
+            The member of the <see cref="P:Ergani.DocumentCardResponseModel.Card"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.DocumentCardResponseModel.Card">
+            <summary>
+            The cards
+            </summary>
+        </member>
+        <member name="M:Ergani.DocumentCardResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.DocumentCardResponseModel.ToString">
+            <inheritdoc/>
+        </member>
+        <member name="T:Ergani.DocumentCardsResponseModel">
+            <summary>
+            Represents a list of document cards
+            </summary>
+        </member>
+        <member name="P:Ergani.DocumentCardsResponseModel.Cards">
+            <summary>
+            The document cards
+            </summary>
+        </member>
+        <member name="M:Ergani.DocumentCardsResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.DocumentEmbeddedCardResponseModel">
+            <summary>
+            Represents a card
+            </summary>
+        </member>
+        <member name="F:Ergani.DocumentEmbeddedCardResponseModel.mEmployerVATNumber">
+            <summary>
+            The member of the <see cref="P:Ergani.DocumentEmbeddedCardResponseModel.EmployerVATNumber"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.DocumentEmbeddedCardResponseModel.mComments">
+            <summary>
+            The member of the <see cref="P:Ergani.DocumentEmbeddedCardResponseModel.Comments"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.DocumentEmbeddedCardResponseModel.EmployerVATNumber">
+            <summary>
+            The employer's VAT number 
+            </summary>
+        </member>
+        <member name="P:Ergani.DocumentEmbeddedCardResponseModel.Branch">
+            <summary>
+            The branch
+            </summary>
+        </member>
+        <member name="P:Ergani.DocumentEmbeddedCardResponseModel.Comments">
+            <summary>
+            The comments
+            </summary>
+        </member>
+        <member name="P:Ergani.DocumentEmbeddedCardResponseModel.Details">
+            <summary>
+            The details of the card
+            </summary>
+        </member>
+        <member name="M:Ergani.DocumentEmbeddedCardResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.DocumentEmbeddedCardResponseModel.ToString">
+            <inheritdoc/>
+        </member>
+        <member name="T:Ergani.DocumentSubmissionResponseModel">
+            <summary>
+            Represents a document submission
+            </summary>
+        </member>
+        <member name="F:Ergani.DocumentSubmissionResponseModel.mId">
+            <summary>
+            The member of the <see cref="P:Ergani.DocumentSubmissionResponseModel.Id"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.DocumentSubmissionResponseModel.mProtocol">
+            <summary>
+            The member of the <see cref="P:Ergani.DocumentSubmissionResponseModel.Protocol"/> property 
+            </summary>
+        </member>
+        <member name="P:Ergani.DocumentSubmissionResponseModel.Id">
+            <summary>
+            The identifier
+            </summary>
+        </member>
+        <member name="P:Ergani.DocumentSubmissionResponseModel.Protocol">
+            <summary>
+            The protocol
+            </summary>
+        </member>
+        <member name="P:Ergani.DocumentSubmissionResponseModel.SubmitDate">
+            <summary>
+            The submission date
+            </summary>
+        </member>
+        <member name="M:Ergani.DocumentSubmissionResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.DocumentSubmissionResponseModel.ToString">
+            <inheritdoc/>
+        </member>
+        <member name="T:Ergani.LoginResponseModel">
+            <summary>
+            Represents a response model for login operations
+            </summary>
+        </member>
+        <member name="F:Ergani.LoginResponseModel.mAccessToken">
+            <summary>
+            The member of the <see cref="P:Ergani.LoginResponseModel.AccessToken"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.LoginResponseModel.mRefreshToken">
+            <summary>
+            The member of the <see cref="P:Ergani.LoginResponseModel.RefreshToken"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.LoginResponseModel.mDateCreated">
+            <summary>
+            The date the access token was created
+            </summary>
+        </member>
+        <member name="P:Ergani.LoginResponseModel.AccessToken">
+            <summary>
+            The access token
+            </summary>
+        </member>
+        <member name="P:Ergani.LoginResponseModel.AccessTokenExpiresIn">
+            <summary>
+            The time until the access token expires from its creation time
+            </summary>
+        </member>
+        <member name="P:Ergani.LoginResponseModel.RefreshToken">
+            <summary>
+            The refresh token
+            </summary>
+        </member>
+        <member name="P:Ergani.LoginResponseModel.RefreshTokenExpiresAt">
+            <summary>
+            The date and time when the refresh token expires
+            </summary>
+        </member>
+        <member name="M:Ergani.LoginResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.LoginResponseModel.HasAccessTokenExpired">
+            <summary>
+            Returns a flag indicating whether the <see cref="P:Ergani.LoginResponseModel.AccessToken"/> has expired or not
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Ergani.LoginResponseModel.ToString">
+            <inheritdoc/>
+        </member>
+        <member name="T:Ergani.Constants">
+            <summary>
+            Constants
+            </summary>
+        </member>
+        <member name="P:Ergani.Constants.UserTypeToStringMapper">
+            <summary>
+            Maps the <see cref="T:Ergani.UserType"/>s to their related <see cref="T:System.String"/>s
+            </summary>
+        </member>
+        <member name="P:Ergani.Constants.ServiceCodeToStringMapper">
+            <summary>
+            Maps the <see cref="T:Ergani.ServiceCode"/>s to their related <see cref="T:System.String"/>s
+            </summary>
+        </member>
+        <member name="P:Ergani.Constants.CheckInActionToStringMapper">
+            <summary>
+            Maps the <see cref="T:Ergani.CheckInAction"/>s to their related <see cref="T:System.String"/>s
+            </summary>
+        </member>
+        <member name="P:Ergani.Constants.ParameterTypeToStringMapper">
+            <summary>
+            Maps the <see cref="T:Ergani.ParameterType"/>s to their related <see cref="T:System.String"/>s
+            </summary>
+        </member>
+        <member name="P:Ergani.Constants.ParameterNameToStringMapper">
+            <summary>
+            Maps the <see cref="T:Ergani.ParameterName"/>s to their related <see cref="T:System.String"/>s
+            </summary>
+        </member>
+        <member name="T:Ergani.CheckInAction">
+            <summary>
+            Provides enumeration over the action type for card operations
+            </summary>
+        </member>
+        <member name="F:Ergani.CheckInAction.Arrival">
+            <summary>
+            Arrival
+            </summary>
+        </member>
+        <member name="F:Ergani.CheckInAction.Departure">
+            <summary>
+            Departure
+            </summary>
+        </member>
+        <member name="T:Ergani.ParameterName">
+            <summary>
+            Provides enumeration over the parameter names 
+            </summary>
+        </member>
+        <member name="F:Ergani.ParameterName.ReportYear">
+            <summary>
+            Yearly report
+            </summary>
+        </member>
+        <member name="F:Ergani.ParameterName.ReportMonth">
+            <summary>
+            Monthly report
+            </summary>
+        </member>
+        <member name="T:Ergani.ParameterType">
+            <summary>
+            Provides enumeration over the parameter types 
+            </summary>
+        </member>
+        <member name="F:Ergani.ParameterType.Text">
+            <summary>
+            Text
+            </summary>
+        </member>
+        <member name="F:Ergani.ParameterType.Date">
+            <summary>
+            Date
+            </summary>
+        </member>
+        <member name="F:Ergani.ParameterType.Int">
+            <summary>
+            Integer
+            </summary>
+        </member>
+        <member name="F:Ergani.ParameterType.Decimal">
+             <summary>
+             Decimal
+            </summary>
+        </member>
+        <member name="F:Ergani.ParameterType.ListString">
+            <summary>
+            List of strings
+            </summary>
+        </member>
+        <member name="F:Ergani.ParameterType.ListInt">
+            <summary>
+            List of integers
+            </summary>
+        </member>
+        <member name="F:Ergani.ParameterType.ListStringDate">
+            <summary>
+            List of string dates
+            </summary>
+        </member>
+        <member name="F:Ergani.ParameterType.XML">
+             <summary>
+             XML
+            </summary>
+        </member>
+        <member name="F:Ergani.ParameterType.MIME">
+             <summary>
+             MIME
+            </summary>
+        </member>
+        <member name="T:Ergani.ServiceCode">
+            <summary>
+            Provides enumeration over the service codes
+            </summary>
+        </member>
+        <member name="F:Ergani.ServiceCode.EX_BASE_01">
+            <summary>
+            EX_BASE_01
+            </summary>
+        </member>
+        <member name="F:Ergani.ServiceCode.EX_BASE_02">
+            <summary>
+            EX_BASE_02
+            </summary>
+        </member>
+        <member name="F:Ergani.ServiceCode.EX_BASE_03">
+            <summary>
+            EX_BASE_03
+            </summary>
+        </member>
+        <member name="F:Ergani.ServiceCode.EX_BASE_04">
+            <summary>
+            Monthly report details
+            </summary>
+        </member>
+        <member name="T:Ergani.UserType">
+            <summary>
+            Provides enumeration over the user types
+            </summary>
+        </member>
+        <member name="F:Ergani.UserType.External">
+            <summary>
+            External user type
+            </summary>
+        </member>
+        <member name="F:Ergani.UserType.ERGANI">
+            <summary>
+            Connected with credentials from the Ergani system
+            </summary>
+        </member>
+        <member name="F:Ergani.UserType.EFKA">
+            <summary>
+            Connected with credentials from the EFKA system
+            </summary>
+        </member>
+        <member name="T:Ergani.CheckInActionToStringJsonConverter">
+            <inheritdoc/>
+        </member>
+        <member name="M:Ergani.CheckInActionToStringJsonConverter.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.CheckInActionToStringJsonConverter.GetMapper">
+            <inheritdoc/>
+        </member>
+        <member name="T:Ergani.DateOnlyToStringJsonConverter">
+            <summary>
+            A <see cref="!:JsonConverter&lt;T&gt;"/> that converts a <see cref="T:System.DateOnly"/> to an Ergani compatible <see cref="T:System.String"/>
+            </summary>
+        </member>
+        <member name="F:Ergani.DateOnlyToStringJsonConverter.DateFormat">
+            <summary>
+            The format that is used for serializing and deserializing dates
+            </summary>
+        </member>
+        <member name="M:Ergani.DateOnlyToStringJsonConverter.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.DateOnlyToStringJsonConverter.GetFormat">
+            <inheritdoc/>
+        </member>
+        <member name="T:Ergani.ParameterNameToStringJsonConverter">
+            <inheritdoc/>
+        </member>
+        <member name="M:Ergani.ParameterNameToStringJsonConverter.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.ParameterNameToStringJsonConverter.GetMapper">
+            <inheritdoc/>
+        </member>
+        <member name="T:Ergani.ParameterTypeToStringJsonConverter">
+            <inheritdoc/>
+        </member>
+        <member name="M:Ergani.ParameterTypeToStringJsonConverter.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.ParameterTypeToStringJsonConverter.GetMapper">
+            <inheritdoc/>
+        </member>
+        <member name="T:Ergani.ServiceCodeToStringJsonConverter">
+            <inheritdoc/>
+        </member>
+        <member name="M:Ergani.ServiceCodeToStringJsonConverter.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.ServiceCodeToStringJsonConverter.GetMapper">
+            <inheritdoc/>
+        </member>
+        <member name="T:Ergani.TimeSpanToIntJsonConverter">
+            <summary>
+            A <see cref="T:Newtonsoft.Json.JsonConverter`1"/> used for converting a <see cref="T:System.TimeSpan"/> to an <see cref="T:System.Int32"/> representing the total seconds of the <see cref="T:System.TimeSpan"/> and vice versa.
+            </summary>
+        </member>
+        <member name="M:Ergani.TimeSpanToIntJsonConverter.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.TimeSpanToIntJsonConverter.ReadJson(Newtonsoft.Json.JsonReader,System.Type,System.TimeSpan,System.Boolean,Newtonsoft.Json.JsonSerializer)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Ergani.TimeSpanToIntJsonConverter.WriteJson(Newtonsoft.Json.JsonWriter,System.TimeSpan,Newtonsoft.Json.JsonSerializer)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Ergani.UserTypeToStringJsonConverter">
+            <inheritdoc/>
+        </member>
+        <member name="M:Ergani.UserTypeToStringJsonConverter.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.UserTypeToStringJsonConverter.GetMapper">
+            <inheritdoc/>
+        </member>
+    </members>
+</doc>
