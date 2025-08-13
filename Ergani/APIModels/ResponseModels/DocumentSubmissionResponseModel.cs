@@ -1,5 +1,6 @@
 ﻿using Newtonsoft.Json;
 using System;
+using System.Diagnostics.CodeAnalysis;
 
 namespace Ergani
 {
@@ -27,6 +28,7 @@ namespace Ergani
         /// <summary>
         /// The identifier
         /// </summary>
+        [AllowNull]
         [JsonProperty("id")]
         public string Id
         {
@@ -37,6 +39,7 @@ namespace Ergani
         /// <summary>
         /// The protocol
         /// </summary>
+        [AllowNull]
         [JsonProperty("protocol")]
         public string Protocol
         {
@@ -47,6 +50,7 @@ namespace Ergani
         /// <summary>
         /// The submission date
         /// </summary>
+        [AllowNull]
         [JsonProperty("submitDate")]
         public DateTimeOffset SubmitDate { get; set; }
 

@@ -1,5 +1,6 @@
 ﻿using Newtonsoft.Json;
 using System;
+using System.Diagnostics.CodeAnalysis;
 
 namespace Ergani
 {
@@ -37,6 +38,7 @@ namespace Ergani
         /// <summary>
         /// The employee's VAT number
         /// </summary>
+        [AllowNull]
         [JsonProperty("f_afm")]
         public string VATNumber
         {
@@ -47,6 +49,7 @@ namespace Ergani
         /// <summary>
         /// The employee's last name
         /// </summary>
+        [AllowNull]
         [JsonProperty("f_eponymo")]
         public string LastName
         {
@@ -57,6 +60,7 @@ namespace Ergani
         /// <summary>
         /// The employee's first name
         /// </summary>
+        [AllowNull]
         [JsonProperty("f_onoma")]
         public string FirstName
         {
@@ -86,6 +90,7 @@ namespace Ergani
         /// <summary>
         /// Reason code to be filled in case of late submission
         /// </summary>
+        [AllowNull]
         [JsonProperty("f_aitiologia")]
         public string Reason
         {

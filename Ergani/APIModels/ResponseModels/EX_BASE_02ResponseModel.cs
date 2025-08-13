@@ -1,19 +1,35 @@
 ﻿using Newtonsoft.Json;
+using System.Diagnostics.CodeAnalysis;
 
-namespace Ergani.APIModels.ResponseModels
+namespace Ergani
 {
     /// <summary>
-    /// Represents an EX_BASE_02 service
+    /// Represents a EX_BASE_02 document
     /// </summary>
     public class EX_BASE_02ResponseModel
     {
+        #region Private Members
+
+        /// <summary>
+        /// The member of the <see cref="Branch"/> property
+        /// </summary>
+        private BranchResponseModel? mBranch;
+
+        #endregion
+
         #region Public Properties
 
         /// <summary>
-        /// The service
+        /// The branch
         /// </summary>
-        [JsonProperty("EX_BASE_02")]
-        public BranchResponseModel? EX_BASE_02 { get; set; }
+        [AllowNull]
+        [JsonProperty("Pararthma")]
+        public BranchResponseModel Branch
+        {
+            get => mBranch ??= new();
+
+            set => mBranch = value;
+        }
 
         #endregion
 

@@ -1,4 +1,5 @@
 ﻿using Newtonsoft.Json;
+using System.Diagnostics.CodeAnalysis;
 
 namespace Ergani
 {
@@ -15,9 +16,19 @@ namespace Ergani
         private string? mEmployerVATNumber;
 
         /// <summary>
+        /// The member of the <see cref="Branch"/> property
+        /// </summary>
+        private string? mBranch;
+
+        /// <summary>
         /// The member of the <see cref="Comments"/> property
         /// </summary>
         private string? mComments;
+
+        /// <summary>
+        /// The member of the <see cref="Details"/> property
+        /// </summary>
+        private DocumentCardDetailsResponseModel? mDetails;
 
         #endregion
 
@@ -26,6 +37,7 @@ namespace Ergani
         /// <summary>
         /// The employer's VAT number 
         /// </summary>
+        [AllowNull]
         [JsonProperty("f_afm_ergodoti")]
         public string EmployerVATNumber
         {
@@ -36,12 +48,18 @@ namespace Ergani
         /// <summary>
         /// The branch
         /// </summary>
+        [AllowNull]
         [JsonProperty("f_aa")]
-        public int Branch { get; set; }
+        public string Branch
+        {
+            get => mBranch ?? string.Empty;
+            set => mBranch = value;
+        }
 
         /// <summary>
         /// The comments
         /// </summary>
+        [AllowNull]
         [JsonProperty("f_comments")]
         public string Comments
         {
@@ -52,8 +70,13 @@ namespace Ergani
         /// <summary>
         /// The details of the card
         /// </summary>
+        [AllowNull]
         [JsonProperty("Details")]
-        public DocumentCardDetailsResponseModel? Details { get; set; }
+        public DocumentCardDetailsResponseModel Details
+        {
+            get => mDetails ??= new();
+            set => mDetails = value;
+        }
 
         #endregion
 

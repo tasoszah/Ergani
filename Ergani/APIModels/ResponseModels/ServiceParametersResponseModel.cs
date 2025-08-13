@@ -1,4 +1,5 @@
 ﻿using Newtonsoft.Json;
+using System.Diagnostics.CodeAnalysis;
 
 namespace Ergani
 {
@@ -26,6 +27,7 @@ namespace Ergani
         /// <summary>
         /// The name
         /// </summary>
+        [AllowNull]
         [JsonProperty("name")]
         public string Name
         {
@@ -36,6 +38,7 @@ namespace Ergani
         /// <summary>
         /// The description
         /// </summary>
+        [AllowNull]
         [JsonProperty("description")]
         public string Description
         {

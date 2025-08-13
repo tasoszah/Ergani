@@ -1,19 +1,35 @@
 ﻿using Newtonsoft.Json;
+using System.Diagnostics.CodeAnalysis;
 
 namespace Ergani
 {
     /// <summary>
-    /// Represents an EX_BASE_01 service
+    /// Represents an EX_BASE_01 document
     /// </summary>
     public class EX_BASE_01ResponseModel
     {
+        #region Private Members
+
+        /// <summary>
+        /// The member of the <see cref="Employer"/> property
+        /// </summary>
+        private EmployerResponseModel? mEmployer;
+
+        #endregion
+
         #region Public Properties
 
         /// <summary>
-        /// The service
+        /// The employer information
         /// </summary>
-        [JsonProperty("EX_BASE_01")]
-        public EmployerResponseModel? EX_BASE_01 { get; set; }
+        [AllowNull]
+        [JsonProperty("Ergodotis")]
+        public EmployerResponseModel Employer
+        {
+            get => mEmployer ??= new();
+
+            set => mEmployer = value;
+        }
 
         #endregion
 

@@ -3,9 +3,9 @@
 namespace Ergani
 {
     /// <summary>
-    /// Represents a request model for card details 
+    /// Request model that acts as a wrapper for <see cref="CardDetailsRequestModel"/>
     /// </summary>
-    public class DetailsRequestModel
+    public class CardDetailsWrapperRequestModel
     {
         #region Public Properties
 
@@ -22,7 +22,7 @@ namespace Ergani
         /// <summary>
         /// Default constructor
         /// </summary>
-        public DetailsRequestModel() : base()
+        public CardDetailsWrapperRequestModel() : base()
         {
 
         }

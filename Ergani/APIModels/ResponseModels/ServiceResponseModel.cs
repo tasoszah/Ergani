@@ -1,5 +1,6 @@
 ﻿using Newtonsoft.Json;
 using System.Collections.Generic;
+using System.Diagnostics.CodeAnalysis;
 using System.Linq;
 
 namespace Ergani
@@ -38,6 +39,7 @@ namespace Ergani
         /// <summary>
         /// The name
         /// </summary>
+        [AllowNull]
         [JsonProperty("name")]
         public string Name
         {
@@ -48,6 +50,7 @@ namespace Ergani
         /// <summary>
         /// The description
         /// </summary>
+        [AllowNull]
         [JsonProperty("description")]
         public string Description
         {
@@ -58,6 +61,7 @@ namespace Ergani
         /// <summary>
         /// The instructions
         /// </summary>
+        [AllowNull]
         [JsonProperty("instructions")]
         public string Instrucions
         {
@@ -68,6 +72,7 @@ namespace Ergani
         /// <summary>
         /// The parameters
         /// </summary>
+        [AllowNull]
         [JsonProperty("parameters")]
         public IEnumerable<ServiceParametersResponseModel> Parameters
         {

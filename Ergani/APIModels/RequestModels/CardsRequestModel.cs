@@ -1,20 +1,21 @@
 ﻿using Atom.Web;
 using Newtonsoft.Json;
+using System.Collections.Generic;
 
 namespace Ergani
 {
     /// <summary>
-    /// Represents a request model for cards
+    /// Represents a request model for a list of cards
     /// </summary>
     public class CardsRequestModel : BaseRequestModel
     {
         #region Public Properties
 
         /// <summary>
-        /// Represents a request model for cards
+        /// The cards
         /// </summary>
-        [JsonProperty("Cards")]
-        public CardRequestModel? Cards { get; set; }
+        [JsonProperty("Card")]
+        public IEnumerable<CardRequestModel>? Cards { get; set; }
 
         #endregion
 

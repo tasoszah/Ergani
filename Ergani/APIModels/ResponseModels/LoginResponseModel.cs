@@ -1,13 +1,14 @@
 ﻿using Atom;
 using Newtonsoft.Json;
 using System;
+using System.Diagnostics.CodeAnalysis;
 
 namespace Ergani
 {
     /// <summary>
-    /// Represents a response model for login operations
+    /// Represents a response model for log in operations
     /// </summary>
-    public class LoginResponseModel
+    public class LogInResponseModel
     {
         #region Private Members
 
@@ -33,6 +34,7 @@ namespace Ergani
         /// <summary>
         /// The access token
         /// </summary>
+        [AllowNull]
         [JsonProperty("accessToken")]
         public string AccessToken
         {
@@ -44,11 +46,13 @@ namespace Ergani
         /// The time until the access token expires from its creation time
         /// </summary>
         [JsonProperty("accessTokenExpired")]
+        [JsonConverter(typeof(TimeSpanToIntJsonConverter))]
         public TimeSpan AccessTokenExpiresIn { get; set; }
 
         /// <summary>
         /// The refresh token
         /// </summary>
+        [AllowNull]
         [JsonProperty("refreshToken")]
         public string RefreshToken
         {
@@ -69,7 +73,7 @@ namespace Ergani
         /// <summary>
         /// Default constructor
         /// </summary>
-        public LoginResponseModel() : base()
+        public LogInResponseModel() : base()
         {
 
         }

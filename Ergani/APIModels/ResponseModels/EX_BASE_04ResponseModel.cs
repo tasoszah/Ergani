@@ -1,19 +1,35 @@
 ﻿using Newtonsoft.Json;
+using System.Diagnostics.CodeAnalysis;
 
-namespace Ergani.APIModels.ResponseModels
+namespace Ergani
 {
     /// <summary>
-    /// Represents an EX_BASE_04 service
+    /// Represents a monthly report.
     /// </summary>
     public class EX_BASE_04ResponseModel
     {
+        #region Private Members
+
+        /// <summary>
+        /// The member of the <see cref="MonthReport"/> property
+        /// </summary>
+        private MonthReportResponseModel? mMonthReport;
+
+        #endregion
+
         #region Public Properties
 
         /// <summary>
-        /// The service
+        /// The month report
         /// </summary>
-        [JsonProperty("EX_BASE_04")]
-        public MonthReportResponseModel? EX_BASE_04{ get; set; }
+        [AllowNull]
+        [JsonProperty("MiniaiaKatastash")]
+        public MonthReportResponseModel MonthReport
+        {
+            get => mMonthReport ??= new();
+
+            set => mMonthReport = value;
+        }
 
         #endregion
 

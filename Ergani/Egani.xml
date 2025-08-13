@@ -159,36 +159,6 @@
             Default constructor
             </summary>
         </member>
-        <member name="T:Ergani.EmbeddedCardRequestModel">
-            <summary>
-            Represents a request model for a card
-            </summary>
-        </member>
-        <member name="P:Ergani.EmbeddedCardRequestModel.VATNumber">
-            <summary>
-            The VAT number of the employer
-            </summary>
-        </member>
-        <member name="P:Ergani.EmbeddedCardRequestModel.BranchNumber">
-            <summary>
-            The branch number
-            </summary>
-        </member>
-        <member name="P:Ergani.EmbeddedCardRequestModel.Comments">
-            <summary>
-            The comments
-            </summary>
-        </member>
-        <member name="P:Ergani.EmbeddedCardRequestModel.Details">
-            <summary>
-            The details
-            </summary>
-        </member>
-        <member name="M:Ergani.EmbeddedCardRequestModel.#ctor">
-            <summary>
-            Default constructor
-            </summary>
-        </member>
         <member name="T:Ergani.ExecuteServiceRequestModel">
             <summary>
             Represents a request model for executing a service
@@ -225,6 +195,66 @@
             </summary>
         </member>
         <member name="M:Ergani.ExecuteServicesParametersRequestModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.InternalCardRequestModel">
+            <summary>
+            Represents a request model for a card
+            </summary>
+        </member>
+        <member name="P:Ergani.InternalCardRequestModel.VATNumber">
+            <summary>
+            The VAT number of the employer
+            </summary>
+        </member>
+        <member name="P:Ergani.InternalCardRequestModel.BranchNumber">
+            <summary>
+            The branch number
+            </summary>
+        </member>
+        <member name="P:Ergani.InternalCardRequestModel.Comments">
+            <summary>
+            The comments
+            </summary>
+        </member>
+        <member name="P:Ergani.InternalCardRequestModel.Details">
+            <summary>
+            The details
+            </summary>
+        </member>
+        <member name="M:Ergani.InternalCardRequestModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.RefreshAuthenticationRequestModel">
+            <summary>
+            Request model used for refreshing an access token
+            </summary>
+        </member>
+        <member name="F:Ergani.RefreshAuthenticationRequestModel.mAccessToken">
+            <summary>
+            The member of the <see cref="P:Ergani.RefreshAuthenticationRequestModel.AccessToken"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.RefreshAuthenticationRequestModel.mRefreshToken">
+            <summary>
+            The member of the <see cref="P:Ergani.RefreshAuthenticationRequestModel.RefreshToken"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.RefreshAuthenticationRequestModel.AccessToken">
+            <summary>
+            The access token used for authentication
+            </summary>
+        </member>
+        <member name="P:Ergani.RefreshAuthenticationRequestModel.RefreshToken">
+            <summary>
+            The refresh token used for authentication
+            </summary>
+        </member>
+        <member name="M:Ergani.RefreshAuthenticationRequestModel.#ctor">
             <summary>
             Default constructor
             </summary>
@@ -288,6 +318,39 @@
             <summary>
             Default constructor
             </summary>
+        </member>
+        <member name="T:Ergani.BranchResponseModel">
+            <summary>
+            Represents information of a branch
+            </summary>
+        </member>
+        <member name="F:Ergani.BranchResponseModel.mBranch">
+            <summary>
+            The member of the <see cref="P:Ergani.BranchResponseModel.Branch"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.BranchResponseModel.mAddress">
+            <summary>
+            The member of the <see cref="P:Ergani.BranchResponseModel.Address"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.BranchResponseModel.Branch">
+            <summary>
+            The branch
+            </summary>
+        </member>
+        <member name="P:Ergani.BranchResponseModel.Address">
+            <summary>
+            The address
+            </summary>
+        </member>
+        <member name="M:Ergani.BranchResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.BranchResponseModel.ToString">
+            <inheritdoc/>
         </member>
         <member name="T:Ergani.DocumentCardDetailResponseModel">
             <summary>
@@ -405,6 +468,11 @@
             Represents a list of document cards
             </summary>
         </member>
+        <member name="F:Ergani.DocumentCardsResponseModel.mCards">
+            <summary>
+            The member of the <see cref="P:Ergani.DocumentCardsResponseModel.Cards"/> property
+            </summary>
+        </member>
         <member name="P:Ergani.DocumentCardsResponseModel.Cards">
             <summary>
             The document cards
@@ -496,59 +564,1347 @@
         <member name="M:Ergani.DocumentSubmissionResponseModel.ToString">
             <inheritdoc/>
         </member>
-        <member name="T:Ergani.LoginResponseModel">
+        <member name="T:Ergani.EmployerResponseModel">
             <summary>
-            Represents a response model for login operations
+            Represents an employer
             </summary>
         </member>
-        <member name="F:Ergani.LoginResponseModel.mAccessToken">
+        <member name="F:Ergani.EmployerResponseModel.mId">
             <summary>
-            The member of the <see cref="P:Ergani.LoginResponseModel.AccessToken"/> property
+            The member of the <see cref="P:Ergani.EmployerResponseModel.Id"/> property
             </summary>
         </member>
-        <member name="F:Ergani.LoginResponseModel.mRefreshToken">
+        <member name="F:Ergani.EmployerResponseModel.mVATNumber">
             <summary>
-            The member of the <see cref="P:Ergani.LoginResponseModel.RefreshToken"/> property
+            The member of the <see cref="P:Ergani.EmployerResponseModel.VATNumber"/> property
             </summary>
         </member>
-        <member name="F:Ergani.LoginResponseModel.mDateCreated">
+        <member name="F:Ergani.EmployerResponseModel.mName">
             <summary>
-            The date the access token was created
+            The member of the <see cref="P:Ergani.EmployerResponseModel.Name"/> property
             </summary>
         </member>
-        <member name="P:Ergani.LoginResponseModel.AccessToken">
+        <member name="F:Ergani.EmployerResponseModel.mDenomination">
             <summary>
-            The access token
+            The member of the <see cref="P:Ergani.EmployerResponseModel.Denomination"/> property
             </summary>
         </member>
-        <member name="P:Ergani.LoginResponseModel.AccessTokenExpiresIn">
+        <member name="F:Ergani.EmployerResponseModel.mEmployerRegistrationNumber">
             <summary>
-            The time until the access token expires from its creation time
+            The member of the <see cref="P:Ergani.EmployerResponseModel.EmployerRegistrationNumber"/> property
             </summary>
         </member>
-        <member name="P:Ergani.LoginResponseModel.RefreshToken">
+        <member name="P:Ergani.EmployerResponseModel.Id">
             <summary>
-            The refresh token
+            The Id
             </summary>
         </member>
-        <member name="P:Ergani.LoginResponseModel.RefreshTokenExpiresAt">
+        <member name="P:Ergani.EmployerResponseModel.VATNumber">
             <summary>
-            The date and time when the refresh token expires
+            The VAT number 
             </summary>
         </member>
-        <member name="M:Ergani.LoginResponseModel.#ctor">
+        <member name="P:Ergani.EmployerResponseModel.Name">
+            <summary>
+            The name 
+            </summary>
+        </member>
+        <member name="P:Ergani.EmployerResponseModel.Denomination">
+            <summary>
+            The denomination 
+            </summary>
+        </member>
+        <member name="P:Ergani.EmployerResponseModel.EmployerRegistrationNumber">
+            <summary>
+            The employer registration number
+            </summary>
+        </member>
+        <member name="P:Ergani.EmployerResponseModel.IsInCardSector">
+            <summary>
+            A flag indicating whether he is in the card sector
+            </summary>
+        </member>
+        <member name="M:Ergani.EmployerResponseModel.#ctor">
             <summary>
             Default constructor
             </summary>
         </member>
-        <member name="M:Ergani.LoginResponseModel.HasAccessTokenExpired">
+        <member name="M:Ergani.EmployerResponseModel.ToString">
+            <inheritdoc/>
+        </member>
+        <member name="T:Ergani.ErganiJSONWrapperResponseModel`1">
             <summary>
-            Returns a flag indicating whether the <see cref="P:Ergani.LoginResponseModel.AccessToken"/> has expired or not
+            Represents a wrapper for a JSON object
+            </summary>
+            <typeparam name="T">The type of the data</typeparam>
+        </member>
+        <member name="F:Ergani.ErganiJSONWrapperResponseModel`1.mTitle">
+            <summary>
+            The member of the <see cref="P:Ergani.ErganiJSONWrapperResponseModel`1.Title"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.ErganiJSONWrapperResponseModel`1.mJSON">
+            <summary>
+            The member of the <see cref="P:Ergani.ErganiJSONWrapperResponseModel`1.JSON"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.ErganiJSONWrapperResponseModel`1.Title">
+            <summary>
+            The title
+            </summary>
+        </member>
+        <member name="P:Ergani.ErganiJSONWrapperResponseModel`1.JSON">
+            <summary>
+            The JSON data
+            </summary>
+        </member>
+        <member name="M:Ergani.ErganiJSONWrapperResponseModel`1.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.ErrorResponseModel">
+            <summary>
+            Represents an error
+            </summary>
+        </member>
+        <member name="M:Ergani.ErrorResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.EX_BASE_01ResponseModel">
+            <summary>
+            Represents an EX_BASE_01 document
+            </summary>
+        </member>
+        <member name="F:Ergani.EX_BASE_01ResponseModel.mEmployer">
+            <summary>
+            The member of the <see cref="P:Ergani.EX_BASE_01ResponseModel.Employer"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.EX_BASE_01ResponseModel.Employer">
+            <summary>
+            The employer information
+            </summary>
+        </member>
+        <member name="M:Ergani.EX_BASE_01ResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.EX_BASE_01WrapperResponseModel">
+            <summary>
+            Represents a wrapper for the EX_BASE_01 document
+            </summary>
+        </member>
+        <member name="F:Ergani.EX_BASE_01WrapperResponseModel.mEX_BASE_01">
+            <summary>
+            The member of the <see cref="P:Ergani.EX_BASE_01WrapperResponseModel.EX_BASE_01"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.EX_BASE_01WrapperResponseModel.EX_BASE_01">
+            <summary>
+            The service
+            </summary>
+        </member>
+        <member name="M:Ergani.EX_BASE_01WrapperResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.EX_BASE_02ResponseModel">
+            <summary>
+            Represents a EX_BASE_02 document
+            </summary>
+        </member>
+        <member name="F:Ergani.EX_BASE_02ResponseModel.mBranch">
+            <summary>
+            The member of the <see cref="P:Ergani.EX_BASE_02ResponseModel.Branch"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.EX_BASE_02ResponseModel.Branch">
+            <summary>
+            The branch
+            </summary>
+        </member>
+        <member name="M:Ergani.EX_BASE_02ResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.EX_BASE_02WrapperResponseModel">
+            <summary>
+            Represents a wrapper for the EX_BASE_02 document
+            </summary>
+        </member>
+        <member name="F:Ergani.EX_BASE_02WrapperResponseModel.mEX_BASE_02">
+            <summary>
+            The member of the <see cref="P:Ergani.EX_BASE_02WrapperResponseModel.EX_BASE_02"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.EX_BASE_02WrapperResponseModel.EX_BASE_02">
+            <summary>
+            The service
+            </summary>
+        </member>
+        <member name="M:Ergani.EX_BASE_02WrapperResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.EX_BASE_03ResponseModel">
+            <summary>
+            Represents a EX_BASE_03 document
+            </summary>
+        </member>
+        <member name="F:Ergani.EX_BASE_03ResponseModel.mWorkTypes">
+            <summary>
+            The member of the <see cref="P:Ergani.EX_BASE_03ResponseModel.WorkTypes"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.EX_BASE_03ResponseModel.WorkTypes">
+            <summary>
+            A list of work types
+            </summary>
+        </member>
+        <member name="M:Ergani.EX_BASE_03ResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.EX_BASE_03WrapperResponseModel">
+            <summary>
+            Represents a wrapper for the EX_BASE_03 document
+            </summary>
+        </member>
+        <member name="F:Ergani.EX_BASE_03WrapperResponseModel.mEX_BASE_03">
+            <summary>
+            The member of the <see cref="P:Ergani.EX_BASE_03WrapperResponseModel.EX_BASE_03"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.EX_BASE_03WrapperResponseModel.EX_BASE_03">
+            <summary>
+            The service
+            </summary>
+        </member>
+        <member name="M:Ergani.EX_BASE_03WrapperResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.EX_BASE_04ResponseModel">
+            <summary>
+            Represents a monthly report.
+            </summary>
+        </member>
+        <member name="F:Ergani.EX_BASE_04ResponseModel.mMonthReport">
+            <summary>
+            The member of the <see cref="P:Ergani.EX_BASE_04ResponseModel.MonthReport"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.EX_BASE_04ResponseModel.MonthReport">
+            <summary>
+            The month report
+            </summary>
+        </member>
+        <member name="M:Ergani.EX_BASE_04ResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.EX_BASE_04WrapperResponseModel">
+            <summary>
+            Represents a wrapper for the EX_BASE_04 document
+            </summary>
+        </member>
+        <member name="F:Ergani.EX_BASE_04WrapperResponseModel.mEX_BASE_04">
+            <summary>
+            The member of the <see cref="P:Ergani.EX_BASE_04WrapperResponseModel.EX_BASE_04"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.EX_BASE_04WrapperResponseModel.EX_BASE_04">
+            <summary>
+            The service
+            </summary>
+        </member>
+        <member name="M:Ergani.EX_BASE_04WrapperResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.LogInResponseModel">
+            <summary>
+            Represents a response model for log in operations
+            </summary>
+        </member>
+        <member name="F:Ergani.LogInResponseModel.mAccessToken">
+            <summary>
+            The member of the <see cref="P:Ergani.LogInResponseModel.AccessToken"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.LogInResponseModel.mRefreshToken">
+            <summary>
+            The member of the <see cref="P:Ergani.LogInResponseModel.RefreshToken"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.LogInResponseModel.mDateCreated">
+            <summary>
+            The date the access token was created
+            </summary>
+        </member>
+        <member name="P:Ergani.LogInResponseModel.AccessToken">
+            <summary>
+            The access token
+            </summary>
+        </member>
+        <member name="P:Ergani.LogInResponseModel.AccessTokenExpiresIn">
+            <summary>
+            The time until the access token expires from its creation time
+            </summary>
+        </member>
+        <member name="P:Ergani.LogInResponseModel.RefreshToken">
+            <summary>
+            The refresh token
+            </summary>
+        </member>
+        <member name="P:Ergani.LogInResponseModel.RefreshTokenExpiresAt">
+            <summary>
+            The date and time when the refresh token expires
+            </summary>
+        </member>
+        <member name="M:Ergani.LogInResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.LogInResponseModel.HasAccessTokenExpired">
+            <summary>
+            Returns a flag indicating whether the <see cref="P:Ergani.LogInResponseModel.AccessToken"/> has expired or not
             </summary>
             <returns></returns>
         </member>
-        <member name="M:Ergani.LoginResponseModel.ToString">
+        <member name="M:Ergani.LogInResponseModel.ToString">
             <inheritdoc/>
+        </member>
+        <member name="T:Ergani.MessageResponseModel">
+            <summary>
+            Represents a message
+            </summary>
+        </member>
+        <member name="F:Ergani.MessageResponseModel.mMessage">
+            <summary>
+            The member of the <see cref="P:Ergani.MessageResponseModel.Message"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.MessageResponseModel.Message">
+            <summary>
+            The message 
+            </summary>
+        </member>
+        <member name="M:Ergani.MessageResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.MonthReportResponseModel">
+            <summary>
+            Represents a month report
+            </summary>
+            <remarks>Chat-GPT code, forgive me for the names of the members and properties</remarks>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mErgodotiId">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ErgodotiId"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mPararthmaAa">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.PararthmaAa"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mYear">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.Year"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mMonth">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.Month"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mErgazomenosType">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ErgazomenosType"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mAfm">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.Afm"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mEponimo">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.Eponimo"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mOnoma">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.Onoma"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mOnomaPatera">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.OnomaPatera"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mOnomaMiteras">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.OnomaMiteras"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mSex">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.Sex"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mNationality">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.Nationality"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mMaritalStatus">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.MaritalStatus"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArTeknwn">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArTeknwn"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mAmka">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.Amka"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mEducationLevel">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.EducationLevel"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mXarakthsismos">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.Xarakthsismos"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mSxeshApasxolhshs">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.SxeshApasxolhshs"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mKathestos">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.Kathestos"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mStep">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.Step"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mApodoxes">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.Apodoxes"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mWeekWres">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.WeekWres"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mHourApodoxes">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.HourApodoxes"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mProgramma">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.Programma"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mResponsible">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.Responsible"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnErgasias">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnErgasias"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnTilergasias">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnTilergasias"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAnapaushsRepo">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAnapaushsRepo"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnMhErgasias">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnMhErgasias"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnKanonikhAdeia">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnKanonikhAdeia"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAimodotikhAdeia">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAimodotikhAdeia"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAdeiaExetasewn">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaExetasewn"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAdeiaAxorisApodw">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaAxorisApodw"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAdeiaMhrotitas">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaMhrotitas"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnEidikhParoxhProstasiasThsMhrotitas">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnEidikhParoxhProstasiasThsMhrotitas"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAdeiaPatrotitas">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaPatrotitas"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAdeiaFrontidasPaidiou">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaFrontidasPaidiou"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnGonikhAdeia">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnGonikhAdeia"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAdeiaFrontisti">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaFrontisti"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnErgasiasLogoAnoterasVias">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnErgasiasLogoAnoterasVias"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAdeiaMethodousIatrikwsIpovothoumenhsAnaparagoghs">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaMethodousIatrikwsIpovothoumenhsAnaparagoghs"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAdeiaExetasewnProgennitikouElegxou">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaExetasewnProgennitikouElegxou"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAdeiaGamou">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaGamou"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAdeiaLogwSovarwnNoshmatwnTwnPaidion">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaLogwSovarwnNoshmatwnTwnPaidion"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAdeiaLogwNoshliasPaidion">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaLogwNoshliasPaidion"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAdeiaMonogoneikonOikogeneion">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaMonogoneikonOikogeneion"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAdeiaParakolouthishsSxolikhsEpidosisPaidiou">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaParakolouthishsSxolikhsEpidosisPaidiou"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAdeiaAstheneiasPaidiouHAllouExartoumenouMelous">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaAstheneiasPaidiouHAllouExartoumenouMelous"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnApousiaApoErgasiaLogoViasParenoxlisis">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnApousiaApoErgasiaLogoViasParenoxlisis"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAstheneiasAnipaitiokolimaParoxhsErgasias">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAstheneiasAnipaitiokolimaParoxhsErgasias"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAdeiaAmea">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaAmea"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAdeiaThanatosSyggeneous">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaThanatosSyggeneous"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAdeiaAnhlikwnSpoudastwn">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaAnhlikwnSpoudastwn"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnMetaggiseisAimatosHAimokatharsi">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnMetaggiseisAimatosHAimokatharsi"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnEkpaideytikhAdeiaFoithtesKanepGsee">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnEkpaideytikhAdeiaFoithtesKanepGsee"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAids">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAids"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnEveliktesRythmiseisErgasias">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnEveliktesRythmiseisErgasias"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnFrontidaPaidiouLepta">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnFrontidaPaidiouLepta"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnGonikhAdeiaLepta">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnGonikhAdeiaLepta"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAnoterasViasLepta">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAnoterasViasLepta"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnEveliktesRythmiseisErgasiasLepta">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnEveliktesRythmiseisErgasiasLepta"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnExetaseisProgennitikouLepta">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnExetaseisProgennitikouLepta"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnParakolouthishPaidiouLepta">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnParakolouthishPaidiouLepta"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAlliAdeia">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAlliAdeia"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnAlliAdeiaLepta">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAlliAdeiaLepta"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosLeptwn">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosLeptwn"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mLeptaYperorias">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.LeptaYperorias"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnYperorias">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnYperorias"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosHmerwnKartaErgasias">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosHmerwnKartaErgasias"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosKyriakwnPsoxe">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosKyriakwnPsoxe"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mArithmosKyriakwnKarta">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.ArithmosKyriakwnKarta"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mSynoloHmerwnAdeiasAsfalish">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.SynoloHmerwnAdeiasAsfalish"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.MonthReportResponseModel.mSynoloHmerwnAstheneiasAsfalish">
+            <summary>
+            The member of the <see cref="P:Ergani.MonthReportResponseModel.SynoloHmerwnAstheneiasAsfalish"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ErgodotiId">
+            <summary>
+            ErgodotiId
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.PararthmaAa">
+            <summary>
+            PararthmaAa
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.Year">
+            <summary>
+            Year
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.Month">
+            <summary>
+            Month
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ErgazomenosType">
+            <summary>
+            ErgazomenosType
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.Afm">
+            <summary>
+            Afm
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.Eponimo">
+            <summary>
+            Eponimo
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.Onoma">
+            <summary>
+            Onoma
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.OnomaPatera">
+            <summary>
+            OnomaPatera
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.OnomaMiteras">
+            <summary>
+            OnomaMiteras
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.DateBirth">
+            <summary>
+            DateBirth
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.Sex">
+            <summary>
+            Sex
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.Nationality">
+            <summary>
+            Nationality
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.MaritalStatus">
+            <summary>
+            MaritalStatus
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArTeknwn">
+            <summary>
+            ArTeknwn
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.Amka">
+            <summary>
+            Amka
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.EducationLevel">
+            <summary>
+            EducationLevel
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.Xarakthsismos">
+            <summary>
+            Xarakthsismos
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.SxeshApasxolhshs">
+            <summary>
+            SxeshApasxolhshs
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.Kathestos">
+            <summary>
+            Kathestos
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.Step">
+            <summary>
+            Step
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.Apodoxes">
+            <summary>
+            Apodoxes
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.WeekWres">
+            <summary>
+            WeekWres
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.HourApodoxes">
+            <summary>
+            HourApodoxes
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.Programma">
+            <summary>
+            Programma
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.Responsible">
+            <summary>
+            Responsible
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.DateProslipsis">
+            <summary>
+            DateProslipsis
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnErgasias">
+            <summary>
+            ArithmosHmerwnErgasias
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnTilergasias">
+            <summary>
+            ArithmosHmerwnTilergasias
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAnapaushsRepo">
+            <summary>
+            ArithmosHmerwnAnapaushsRepo
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnMhErgasias">
+            <summary>
+            ArithmosHmerwnMhErgasias
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnKanonikhAdeia">
+            <summary>
+            ArithmosHmerwnKanonikhAdeia
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAimodotikhAdeia">
+            <summary>
+            ArithmosHmerwnAimodotikhAdeia
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaExetasewn">
+            <summary>
+            ArithmosHmerwnAdeiaExetasewn
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaAxorisApodw">
+            <summary>
+            ArithmosHmerwnAdeiaAxorisApodw
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaMhrotitas">
+            <summary>
+            ArithmosHmerwnAdeiaMhrotitas
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnEidikhParoxhProstasiasThsMhrotitas">
+            <summary>
+            ArithmosHmerwnEidikhParoxhProstasiasThsMhrotitas
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaPatrotitas">
+            <summary>
+            ArithmosHmerwnAdeiaPatrotitas
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaFrontidasPaidiou">
+            <summary>
+            ArithmosHmerwnAdeiaFrontidasPaidiou
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnGonikhAdeia">
+            <summary>
+            ArithmosHmerwnGonikhAdeia
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaFrontisti">
+            <summary>
+            ArithmosHmerwnAdeiaFrontisti
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnErgasiasLogoAnoterasVias">
+            <summary>
+            ArithmosHmerwnErgasiasLogoAnoterasVias
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaMethodousIatrikwsIpovothoumenhsAnaparagoghs">
+            <summary>
+            ArithmosHmerwnAdeiaMethodousIatrikwsIpovothoumenhsAnaparagoghs
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaExetasewnProgennitikouElegxou">
+            <summary>
+            ArithmosHmerwnAdeiaExetasewnProgennitikouElegxou
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaGamou">
+            <summary>
+            ArithmosHmerwnAdeiaGamou
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaLogwSovarwnNoshmatwnTwnPaidion">
+            <summary>
+            ArithmosHmerwnAdeiaLogwSovarwnNoshmatwnTwnPaidion
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaLogwNoshliasPaidion">
+            <summary>
+            ArithmosHmerwnAdeiaLogwNoshliasPaidion
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaMonogoneikonOikogeneion">
+            <summary>
+            ArithmosHmerwnAdeiaMonogoneikonOikogeneion
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaParakolouthishsSxolikhsEpidosisPaidiou">
+            <summary>
+            ArithmosHmerwnAdeiaParakolouthishsSxolikhsEpidosisPaidiou
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaAstheneiasPaidiouHAllouExartoumenouMelous">
+            <summary>
+            ArithmosHmerwnAdeiaAstheneiasPaidiouHAllouExartoumenouMelous
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnApousiaApoErgasiaLogoViasParenoxlisis">
+            <summary>
+            ArithmosHmerwnApousiaApoErgasiaLogoViasParenoxlisis
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAstheneiasAnipaitiokolimaParoxhsErgasias">
+            <summary>
+            ArithmosHmerwnAstheneiasAnipaitiokolimaParoxhsErgasias
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaAmea">
+            <summary>
+            ArithmosHmerwnAdeiaAmea
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaThanatosSyggeneous">
+            <summary>
+            ArithmosHmerwnAdeiaThanatosSyggeneous
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAdeiaAnhlikwnSpoudastwn">
+            <summary>
+            ArithmosHmerwnAdeiaAnhlikwnSpoudastwn
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnMetaggiseisAimatosHAimokatharsi">
+            <summary>
+            ArithmosHmerwnMetaggiseisAimatosHAimokatharsi
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnEkpaideytikhAdeiaFoithtesKanepGsee">
+            <summary>
+            ArithmosHmerwnEkpaideytikhAdeiaFoithtesKanepGsee
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAids">
+            <summary>
+            ArithmosHmerwnAids
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnEveliktesRythmiseisErgasias">
+            <summary>
+            ArithmosHmerwnEveliktesRythmiseisErgasias
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnFrontidaPaidiouLepta">
+            <summary>
+            ArithmosHmerwnFrontidaPaidiouLepta
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnGonikhAdeiaLepta">
+            <summary>
+            ArithmosHmerwnGonikhAdeiaLepta
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAnoterasViasLepta">
+            <summary>
+            ArithmosHmerwnAnoterasViasLepta
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnEveliktesRythmiseisErgasiasLepta">
+            <summary>
+            ArithmosHmerwnEveliktesRythmiseisErgasiasLepta
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnExetaseisProgennitikouLepta">
+            <summary>
+            ArithmosHmerwnExetaseisProgennitikouLepta
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnParakolouthishPaidiouLepta">
+            <summary>
+            ArithmosHmerwnParakolouthishPaidiouLepta
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAlliAdeia">
+            <summary>
+            ArithmosHmerwnAlliAdeia
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnAlliAdeiaLepta">
+            <summary>
+            ArithmosHmerwnAlliAdeiaLepta
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosLeptwn">
+            <summary>
+            ArithmosLeptwn
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.LeptaYperorias">
+            <summary>
+            LeptaYperorias
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnYperorias">
+            <summary>
+            ArithmosHmerwnYperorias
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosHmerwnKartaErgasias">
+            <summary>
+            ArithmosHmerwnKartaErgasias
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosKyriakwnPsoxe">
+            <summary>
+            ArithmosKyriakwnPsoxe
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.ArithmosKyriakwnKarta">
+            <summary>
+            ArithmosKyriakwnKarta
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.SynoloHmerwnAdeiasAsfalish">
+            <summary>
+            SynoloHmerwnAdeiasAsfalish
+            </summary>
+        </member>
+        <member name="P:Ergani.MonthReportResponseModel.SynoloHmerwnAstheneiasAsfalish">
+            <summary>
+            SynoloHmerwnAstheneiasAsfalish
+            </summary>
+        </member>
+        <member name="M:Ergani.MonthReportResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="T:Ergani.ServiceParametersResponseModel">
+            <summary>
+            Represents the parameters of services
+            </summary>
+        </member>
+        <member name="F:Ergani.ServiceParametersResponseModel.mName">
+            <summary>
+            The member of the <see cref="P:Ergani.ServiceParametersResponseModel.Name"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.ServiceParametersResponseModel.mDescription">
+            <summary>
+            The member of the <see cref="P:Ergani.ServiceParametersResponseModel.Description"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.ServiceParametersResponseModel.Name">
+            <summary>
+            The name
+            </summary>
+        </member>
+        <member name="P:Ergani.ServiceParametersResponseModel.Description">
+            <summary>
+            The description
+            </summary>
+        </member>
+        <member name="P:Ergani.ServiceParametersResponseModel.IsRequired">
+            <summary>
+            A flag indicating whether the parameter is required
+            </summary>
+        </member>
+        <member name="P:Ergani.ServiceParametersResponseModel.Type">
+            <summary>
+            The type
+            </summary>
+        </member>
+        <member name="P:Ergani.ServiceParametersResponseModel.MaxLength">
+            <summary>
+            The maximum length of the parameter name if it is a text
+            </summary>
+        </member>
+        <member name="M:Ergani.ServiceParametersResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.ServiceParametersResponseModel.ToString">
+            <inheritdoc/>
+        </member>
+        <member name="T:Ergani.ServiceResponseModel">
+            <summary>
+            Represents a service
+            </summary>
+        </member>
+        <member name="F:Ergani.ServiceResponseModel.mName">
+            <summary>
+            The member of the <see cref="P:Ergani.ServiceResponseModel.Name"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.ServiceResponseModel.mDescription">
+            <summary>
+            The member of the <see cref="P:Ergani.ServiceResponseModel.Description"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.ServiceResponseModel.mInstrucions">
+            <summary>
+            The member of the <see cref="P:Ergani.ServiceResponseModel.Instrucions"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.ServiceResponseModel.mParameters">
+            <summary>
+            The member of the <see cref="P:Ergani.ServiceResponseModel.Parameters"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.ServiceResponseModel.Name">
+            <summary>
+            The name
+            </summary>
+        </member>
+        <member name="P:Ergani.ServiceResponseModel.Description">
+            <summary>
+            The description
+            </summary>
+        </member>
+        <member name="P:Ergani.ServiceResponseModel.Instrucions">
+            <summary>
+            The instructions
+            </summary>
+        </member>
+        <member name="P:Ergani.ServiceResponseModel.Parameters">
+            <summary>
+            The parameters
+            </summary>
+        </member>
+        <member name="M:Ergani.ServiceResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.ServiceResponseModel.ToString">
+            <inheritdoc/>
+        </member>
+        <member name="T:Ergani.SubmissionResponseModel">
+            <summary>
+            Represents a submission
+            </summary>
+        </member>
+        <member name="F:Ergani.SubmissionResponseModel.mCode">
+            <summary>
+            The member of the <see cref="P:Ergani.SubmissionResponseModel.Code"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.SubmissionResponseModel.mDescription">
+            <summary>
+            The member of the <see cref="P:Ergani.SubmissionResponseModel.Description"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.SubmissionResponseModel.Id">
+            <summary>
+            The identifier 
+            </summary>
+        </member>
+        <member name="P:Ergani.SubmissionResponseModel.Code">
+            <summary>
+            The code
+            </summary>
+        </member>
+        <member name="P:Ergani.SubmissionResponseModel.Description">
+            <summary>
+            The description
+            </summary>
+        </member>
+        <member name="M:Ergani.SubmissionResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.SubmissionResponseModel.ToString">
+            <inheritdoc/>
+        </member>
+        <member name="T:Ergani.WorkTypeResponseModel">
+            <summary>
+            Represents a work type
+            </summary>
+        </member>
+        <member name="F:Ergani.WorkTypeResponseModel.mCode">
+            <summary>
+            The member of the <see cref="P:Ergani.WorkTypeResponseModel.Code"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.WorkTypeResponseModel.mDescription">
+            <summary>
+            The member of the <see cref="P:Ergani.WorkTypeResponseModel.Description"/> property
+            </summary>
+        </member>
+        <member name="F:Ergani.WorkTypeResponseModel.mExtra">
+            <summary>
+            The member of the <see cref="P:Ergani.WorkTypeResponseModel.Extra"/> property
+            </summary>
+        </member>
+        <member name="P:Ergani.WorkTypeResponseModel.Code">
+            <summary>
+            The code
+            </summary>
+        </member>
+        <member name="P:Ergani.WorkTypeResponseModel.Description">
+            <summary>
+            The description
+            </summary>
+        </member>
+        <member name="P:Ergani.WorkTypeResponseModel.Extra">
+            <summary>
+            The extra
+            </summary>
+        </member>
+        <member name="M:Ergani.WorkTypeResponseModel.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.WorkTypeResponseModel.ToString">
+            <inheritdoc/>
+        </member>
+        <member name="T:Ergani.APIRoutes">
+            <summary>
+            The API routes
+            </summary>
+        </member>
+        <member name="F:Ergani.APIRoutes.ProductionRoute">
+            <summary>
+            The production route
+            </summary>
+        </member>
+        <member name="F:Ergani.APIRoutes.TestingRoute">
+            <summary>
+            The testing route
+            </summary>
+        </member>
+        <member name="M:Ergani.APIRoutes.GetBaseRoute(System.Boolean)">
+            <summary>
+            Gets the base route for the API based on whether to use the test environment or not
+            </summary>
+            <param name="shouldUseTestEnvironment">The flag indicating whether the test environment should be used</param>
+        </member>
+        <member name="M:Ergani.APIRoutes.GetAuthenticationRoute(System.Boolean)">
+            <summary>
+            The authentication route
+            </summary>
+        </member>
+        <member name="M:Ergani.APIRoutes.GetAuthenticationRefreshRoute(System.Boolean)">
+            <summary>
+            The authentication refresh route
+            </summary>
+        </member>
+        <member name="M:Ergani.APIRoutes.GetLogoutRoute(System.Boolean)">
+            <summary>
+            The logout route
+            </summary>
+        </member>
+        <member name="M:Ergani.APIRoutes.GetLookupSubmissionsRoute(System.Boolean)">
+            <summary>
+            The lookup submissions route
+            </summary>
+        </member>
+        <member name="M:Ergani.APIRoutes.GetDocumentsRoute(System.Boolean)">
+            <summary>
+            The documents route for WRKCardSE code 
+            </summary>
+        </member>
+        <member name="M:Ergani.APIRoutes.GetCancelSubmissionOfDocumentsRoute(System.Boolean)">
+            <summary>
+            The route for canceling the submission of documents
+            </summary>
+        </member>
+        <member name="M:Ergani.APIRoutes.GetDocumentsDownloadRoute(System.Boolean,System.String,System.DateOnly)">
+            <summary>
+            The route for downloading the documents
+            </summary>
+        </member>
+        <member name="M:Ergani.APIRoutes.GetServicesListRoute(System.Boolean)">
+            <summary>
+            The services list route
+            </summary>
+        </member>
+        <member name="M:Ergani.APIRoutes.GetExecuteServiceRoute(System.Boolean)">
+            <summary>
+            The execute service route
+            </summary>
         </member>
         <member name="T:Ergani.Constants">
             <summary>
@@ -578,6 +1934,31 @@
         <member name="P:Ergani.Constants.ParameterNameToStringMapper">
             <summary>
             Maps the <see cref="T:Ergani.ParameterName"/>s to their related <see cref="T:System.String"/>s
+            </summary>
+        </member>
+        <member name="T:Ergani.ErganiCredntials">
+            <summary>
+            The credentials used for the Ergani API
+            </summary>
+        </member>
+        <member name="P:Ergani.ErganiCredntials.Username">
+            <summary>
+            The username
+            </summary>
+        </member>
+        <member name="P:Ergani.ErganiCredntials.Password">
+            <summary>
+            The password
+            </summary>
+        </member>
+        <member name="P:Ergani.ErganiCredntials.UserType">
+            <summary>
+            The user type
+            </summary>
+        </member>
+        <member name="M:Ergani.ErganiCredntials.#ctor(System.String,System.String,Ergani.UserType)">
+            <summary>
+            Default constructor
             </summary>
         </member>
         <member name="T:Ergani.CheckInAction">
@@ -704,6 +2085,131 @@
             <summary>
             Connected with credentials from the EFKA system
             </summary>
+        </member>
+        <member name="T:Ergani.ErganiClient">
+            <summary>
+            An agent capable of making API requests to the Ergani web API
+            </summary>
+        </member>
+        <member name="F:Ergani.ErganiClient.mLogInInformation">
+            <summary>
+            The log in information provided by the <see cref="M:Ergani.ErganiClient.LogInAsync"/> method
+            </summary>
+        </member>
+        <member name="P:Ergani.ErganiClient.ShouldUseTestEnvironment">
+            <summary>
+            A flag indicating whether to use the test environment or not
+            </summary>
+        </member>
+        <member name="P:Ergani.ErganiClient.Credentials">
+            <summary>
+            The credentials
+            </summary>
+        </member>
+        <member name="P:Ergani.ErganiClient.Client">
+            <summary>
+            The client used to make web requests to the Ergani API
+            </summary>
+        </member>
+        <member name="M:Ergani.ErganiClient.#ctor(Ergani.ErganiCredntials,System.Boolean)">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:Ergani.ErganiClient.LogInAsync">
+            <summary>
+            Executes a log in operation and returns credentials that cab be used for accessing the REST endpoints
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Ergani.ErganiClient.RefreshTokenAsync">
+            <summary>
+            Executes a refresh operation using the <see cref="P:Ergani.LogInResponseModel.RefreshToken"/> to retrieve a new
+            <see cref="P:Ergani.LogInResponseModel.AccessToken"/> and a new <see cref="P:Ergani.LogInResponseModel.RefreshToken"/>
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Ergani.ErganiClient.LogOutAsync">
+            <summary>
+            Executes a log out operation, invalidating the current <see cref="P:Ergani.LogInResponseModel.RefreshToken"/>
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Ergani.ErganiClient.LookupSubmissionsAsync">
+            <summary>
+            Looks up the submissions
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Ergani.ErganiClient.GetDocumentsAsync">
+            <summary>
+            Gets the documents
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Ergani.ErganiClient.PostDocumentsAsync(Ergani.CardsRequestModel)">
+            <summary>
+            Post documents
+            </summary>
+            <param name="model"> The model</param>
+            <returns></returns>
+        </member>
+        <member name="M:Ergani.ErganiClient.CancelDocumentsAsync(Ergani.CancelDocumentRequestModel)">
+            <summary>
+            Cancel a document
+            </summary>
+            <param name="model"> The model</param>
+            <returns></returns>
+        </member>
+        <member name="M:Ergani.ErganiClient.GetDocumentAsBase64PDFAsync(System.String,System.DateOnly)">
+            <summary>
+            Gets a PDF in Base64 format that represents a document
+            </summary>
+            <param name="protocol"> The protocol number of the document</param>
+            <param name="date"> The date of submission</param>
+            <returns></returns>
+        </member>
+        <member name="M:Ergani.ErganiClient.WebServicesListAsync">
+            <summary>
+            Gets the services list
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Ergani.ErganiClient.ExecuteEX_BASE_01ServiceAsync(Ergani.ExecuteServiceRequestModel)">
+            <summary>
+            Executes EX_BASE_01 service 
+            </summary>
+            <param name="model"> The model</param>
+            <returns></returns>
+        </member>
+        <member name="M:Ergani.ErganiClient.ExecuteEX_BASE_02ServiceAsync(Ergani.ExecuteServiceRequestModel)">
+            <summary>
+            Executes EX_BASE_02 service 
+            </summary>
+            <param name="model"> The model</param>
+            <returns></returns>
+        </member>
+        <member name="M:Ergani.ErganiClient.ExecuteEX_BASE_03ServiceAsync(Ergani.ExecuteServiceRequestModel)">
+            <summary>
+            Executes EX_BASE_03 service 
+            </summary>
+            <param name="model"> The model</param>
+            <returns></returns>
+        </member>
+        <member name="M:Ergani.ErganiClient.ExecuteEX_BASE_04ServiceAsync(Ergani.ExecuteServiceRequestModel)">
+            <summary>
+            Executes EX_BASE_04 service 
+            </summary>
+            <param name="model"> The model</param>
+            <returns></returns>
+        </member>
+        <member name="M:Ergani.ErganiClient.ExecuteAsync``1(System.Func{Ergani.LogInResponseModel,System.Threading.Tasks.Task{Atom.Web.WebRequestResult{``0}}})">
+            <summary>
+            Executes the specified <paramref name="action"/> after ensuring that a valid JWT has been retrieved.
+            </summary>
+            <typeparam name="T">The type of the result</typeparam>
+            <param name="action">The action</param>
+            <returns></returns>
         </member>
         <member name="T:Ergani.CheckInActionToStringJsonConverter">
             <inheritdoc/>

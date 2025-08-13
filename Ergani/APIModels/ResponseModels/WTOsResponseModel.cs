@@ -1,33 +1,35 @@
 ﻿using Newtonsoft.Json;
 using System.Collections.Generic;
+using System.Diagnostics.CodeAnalysis;
 using System.Linq;
 
 namespace Ergani
 {
     /// <summary>
-    /// Represents a list of work types
+    /// Represents a list of WTOs
     /// </summary>
-    public class WorkTypesResponseModel
+    public class WTOsResponseModel
     {
         #region Private Members
 
         /// <summary>
-        /// The member of the <see cref="WorkTypes"/> property
+        /// The member of <see cref="mWTO"/> property
         /// </summary>
-        private IEnumerable<WorkTypeResponseModel>? mWorkTypes;
+        private IEnumerable<WTOResponseModel>? mWTO;
 
         #endregion
 
         #region Public Properties
 
         /// <summary>
-        /// A list of work types
+        /// The list of WTOs
         /// </summary>
-        [JsonProperty("Param")]
-        public IEnumerable<WorkTypeResponseModel> WorkTypes
+        [AllowNull]
+        [JsonProperty("WTO")]
+        public IEnumerable<WTOResponseModel> WTO
         {
-            get => mWorkTypes ?? Enumerable.Empty<WorkTypeResponseModel>();
-            set => mWorkTypes = value;
+            get => mWTO ?? Enumerable.Empty<WTOResponseModel>();
+            set => mWTO = value;
         }
 
         #endregion
@@ -37,7 +39,7 @@ namespace Ergani
         /// <summary>
         /// Default constructor
         /// </summary>
-        public WorkTypesResponseModel() : base()
+        public WTOsResponseModel() : base()
         {
 
         }

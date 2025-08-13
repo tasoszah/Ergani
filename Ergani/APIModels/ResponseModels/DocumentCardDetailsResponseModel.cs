@@ -1,5 +1,6 @@
 ﻿using Newtonsoft.Json;
 using System.Collections.Generic;
+using System.Diagnostics.CodeAnalysis;
 using System.Linq;
 
 namespace Ergani
@@ -23,6 +24,7 @@ namespace Ergani
         /// <summary>
         /// The card details
         /// </summary>
+        [AllowNull]
         [JsonProperty("CardDetails")]
         public IEnumerable<DocumentCardDetailResponseModel> CardDetails
         {

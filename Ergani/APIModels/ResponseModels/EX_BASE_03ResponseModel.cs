@@ -1,19 +1,36 @@
 ﻿using Newtonsoft.Json;
+using System.Collections.Generic;
+using System.Diagnostics.CodeAnalysis;
+using System.Linq;
 
 namespace Ergani
 {
     /// <summary>
-    /// Represents an EX_BASE_03 service
+    /// Represents a EX_BASE_03 document
     /// </summary>
-    internal class EX_BASE_03ResponseModel
+    public class EX_BASE_03ResponseModel
     {
+        #region Private Members
+
+        /// <summary>
+        /// The member of the <see cref="WorkTypes"/> property
+        /// </summary>
+        private IEnumerable<WorkTypeResponseModel>? mWorkTypes;
+
+        #endregion
+
         #region Public Properties
 
         /// <summary>
-        /// The service
+        /// A list of work types
         /// </summary>
-        [JsonProperty("EX_BASE_03")]
-        public WorkTypesResponseModel? EX_BASE_03 { get; set; }
+        [AllowNull]
+        [JsonProperty("Param")]
+        public IEnumerable<WorkTypeResponseModel> WorkTypes
+        {
+            get => mWorkTypes ?? Enumerable.Empty<WorkTypeResponseModel>();
+            set => mWorkTypes = value;
+        }
 
         #endregion
 

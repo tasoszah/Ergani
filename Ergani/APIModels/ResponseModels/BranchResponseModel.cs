@@ -1,19 +1,50 @@
 ﻿using Newtonsoft.Json;
+using System.Diagnostics.CodeAnalysis;
 
-namespace Ergani.APIModels.ResponseModels
+namespace Ergani
 {
     /// <summary>
-    /// Represents a branch
+    /// Represents information of a branch
     /// </summary>
     public class BranchResponseModel
     {
+        #region Private Members
+
+        /// <summary>
+        /// The member of the <see cref="Branch"/> property
+        /// </summary>
+        private string? mBranch;
+
+        /// <summary>
+        /// The member of the <see cref="Address"/> property
+        /// </summary>
+        private string? mAddress;
+
+        #endregion
+
         #region Public Properties
 
         /// <summary>
         /// The branch
         /// </summary>
-        [JsonProperty("Pararthma")]
-        public InternalBranchResponseModel? Branch { get; set; }
+        [AllowNull]
+        [JsonProperty("Aa")]
+        public string Branch
+        {
+            get => mBranch ?? string.Empty;
+            set => mBranch = value;
+        }
+
+        /// <summary>
+        /// The address
+        /// </summary>
+        [AllowNull]
+        [JsonProperty("Address")]
+        public string Address
+        {
+            get => mAddress ?? string.Empty;
+            set => mAddress = value;
+        }
 
         #endregion
 
@@ -26,6 +57,13 @@ namespace Ergani.APIModels.ResponseModels
         {
 
         }
+
+        #endregion
+
+        #region Public Methods
+
+        /// <inheritdoc/>
+        public override string ToString() => Address;
 
         #endregion
     }
